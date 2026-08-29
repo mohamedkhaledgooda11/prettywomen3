@@ -1,0 +1,6 @@
+{
+  "name": "prettywoman3",
+  "description": "متجر prettywoman3 - فاونديشن مونايا (Monaya Mattifying Second Skin Effect Foundation) الأصلي مع هدية مجانية وعروض حصرية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
